@@ -1,0 +1,31 @@
+build/
+*.o
+*.a
+*.so
+*.exe
+*.out
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Runtime
+/var/lib/edge_gateway/
+/var/log/edge_gateway/
+*.snap
+*.wal
+
+# OS
+.DS_Store
+Thumbs.db
